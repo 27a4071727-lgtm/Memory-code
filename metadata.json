@@ -1,0 +1,5 @@
+{
+  "name": "Echoes: Voice-Engraved Memories",
+  "description": "Premium jewelry that carries the voice of your loved ones. Every piece features a unique Memory Code to hear private audio messages forever.",
+  "requestFramePermissions": ["microphone"]
+}
